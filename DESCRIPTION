@@ -1,0 +1,20 @@
+Package: amappexa
+Title: aMAP Hepatocellular Carcinoma Risk Score - ModelsCloud Service
+Version: 0.1.0
+Authors@R: c(
+    person("Ramin", "Rezaeianzadeh", email = "raminrzn@student.ubc.ca",
+           role = c("aut", "cre")))
+Description: The aMAP score (age, male sex, albumin-bilirubin, platelets) and
+    risk group for hepatocellular carcinoma in adults with chronic hepatitis
+    (Fan et al., J Hepatol 2020 <doi:10.1016/j.jhep.2020.07.025>), with the
+    published group-level 5-year incidences. No individual probability is
+    returned.
+License: GPL-3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends: R (>= 4.0.0)
+Imports: jsonlite, utils
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://github.com/raminrzn/amappexa
